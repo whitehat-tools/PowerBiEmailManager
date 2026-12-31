@@ -1,0 +1,28 @@
+# Build outputs
+bin/
+obj/
+publish/
+
+# Visual Studio / .NET user files
+*.user
+*.suo
+*.cache
+.vs/
+
+# Portable browser sessions, cookies, mappings, and logs (SENSITIVE - DO NOT COMMIT)
+EdgeUserData/
+Logs/
+*.log
+
+# Automatic backups
+Backup/
+email backup/
+
+# Power BI & large data files
+*.pbix
+*.xlsx
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
